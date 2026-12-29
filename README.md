@@ -516,6 +516,8 @@ This comprehensive list showcases the latest and greatest AI-powered development
 
 **[Shell Whiz](https://github.com/beimzhan/shell-whiz)** - A highly configurable CLI assistant for generating and explaining shell commands.
 
+**[ShieldSafe](https://github.com/young3325/ShieldSafe)** - An Agent Skill and Python CLI that reviews web app settings and flags missing security evidence before deployment.
+
 **[Smol Developer](https://github.com/smol-ai/developer)** - A CLI agent that generates entire repositories from a prompt, using OpenAI and Anthropic.
 
 **[Snyk](https://snyk.io/)** - A developer security platform that helps find and fix vulnerabilities in code, dependencies, and containers.
